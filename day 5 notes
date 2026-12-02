@@ -135,7 +135,7 @@ spanning-tree mode Rapid-pvst
 spanning-tree backbonefast 
 spanning-tree portfast bpduguard default
 int range fa0/1-8
-spanning-tree postfast 
+spanning-tree portfast 
 end
 
 @Non-RootBridge(corebaba)
